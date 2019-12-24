@@ -41,6 +41,14 @@ enchantments:
   DAMAGE_ALL: 1
   DURABILITY: 2
 
+gun-modifiers:
+  bazooka:
+    extra-damage: 30.0
+    damage-reduction: 20.0
+  grenade:
+    extra-damage: 30.0
+    damage-reduction: 20.0
+
 custom-effects:
   AUTO_SMELT:
     particle-enabled: true

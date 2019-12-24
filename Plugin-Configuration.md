@@ -1,0 +1,1 @@
+Masks essentially fully customizable. Each setting below pertains to the plugin itself, and **all** masks, not necessarily to a specific mask.

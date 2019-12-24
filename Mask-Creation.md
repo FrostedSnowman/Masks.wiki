@@ -85,7 +85,8 @@ Here is a breakdown of each section within the configuration.
 * `chat-format` - The chat format that should be used when wearing the mask
 * `effects-on-pvp` - Effects to be applied when a player enter PVP comb.at The format is **\<POTION_TYPE>;\<AMPLIFIER>**;<SECONDS>
 * `mask-disguise` - This requires LibsDisguises. It will disguise a player during the duration of them wearing a mask.
-enchantments This allows you to add enchantments to a mask. Put the enchantment name and the level separated by a semicolon. You can find all enchants here: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html
+* `enchantments` - This allows you to add enchantments to a mask. Put the enchantment name and the level separated by a semicolon. You can find all enchants here: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html
+* `gun-modifiers` - This is for the [CrackShot](https://www.spigotmc.org/resources/crackshot-guns.48301/) plugin. You can add weapons as sections, as seen above. Each gun section has two subsections, one which allows extra damage to be applied when the gun is used, and the other is the reduced damage taken from that gun. **Both of these values are in percentages.**
 * `texture-update-interval` - This is the delay between textures that will be applied to this mask. The update time for the mask animation.
 * `custom-effects` - Here you can define custom effects but they must be in the format of a configuration section as seen in the example above. It's easier to copy and paste the ones in the example and modify them as you wish. This will prevent any kind of mistake from manually typing them. There are currently 4 types **(NAMES MUST BE EXACTLY AS SEEN BELOW)**:
   * AUTO_SMELT

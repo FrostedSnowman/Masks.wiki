@@ -6,7 +6,7 @@ lore:
 
 potionType:
  - WEAKNESS;2
-  - SPEED;5
+ - SPEED;5
 
 on-wear-commands:
  - 'give %player% diamond 1'

@@ -8,6 +8,12 @@ Learn how to create your own masks.
 
 ***
 
+### [Texture Generation](https://github.com/FrostedSnowman/Masks/wiki/Texture-Generation)
+Learn how to generate your own mask textures.
+
+
+***
+
 
 ### [Plugin Configuration](https://github.com/FrostedSnowman/Masks/wiki/Plugin-Configuration)
 View the plugin's configuration and settings.

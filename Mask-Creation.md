@@ -86,4 +86,4 @@ enchantments This allows you to add enchantments to a mask. Put the enchantment 
   * NO_FALL_DAMAGE
   * SATURATION
   * EXTRA_HEALTH
-* `texture.value` - The value representing the mask's skin. Learn how to generate your texture value here. If you specify multiple textures separated by a comma, the mask will automatically cycle through the textures.
+* `texture.value` - The value representing the mask's skin. Learn how to generate your texture value [here](https://github.com/FrostedSnowman/Masks/wiki/Texture-Generation). If you specify multiple textures separated by a comma, the mask will automatically cycle through the textures.

@@ -33,6 +33,10 @@ custom-join-message: '&a&n%player%&d joined wearing %mask%.'
 effects-on-pvp:
  - 'INCREASE_DAMAGE;3;5'
 
+damage-modifiers:
+  extra-damage: 5.0
+  damage-reduction: 10.0
+
 mask-disguise:
   entity-type: CREEPER
   custom-name: '&a&lCreeper'
@@ -84,6 +88,7 @@ Here is a breakdown of each section within the configuration.
 * `hide-nametag` - Hides the player's nametag when wearing the mask
 * `chat-format` - The chat format that should be used when wearing the mask
 * `effects-on-pvp` - Effects to be applied when a player enter PVP comb.at The format is **\<POTION_TYPE>;\<AMPLIFIER>**;<SECONDS>
+* `damage-modifiers` - Applies modifiers to damage dealt or received. Both values are in percentages. 5 = 5% more damage
 * `mask-disguise` - This requires LibsDisguises. It will disguise a player during the duration of them wearing a mask.
 * `enchantments` - This allows you to add enchantments to a mask. Put the enchantment name and the level separated by a semicolon. You can find all enchants here: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html
 * `gun-modifiers` - This is for the [CrackShot](https://www.spigotmc.org/resources/crackshot-guns.48301/) plugin. You can add weapons as sections, as seen above. Each gun section has two subsections, one which allows extra damage to be applied when the gun is used, and the other is the reduced damage taken from that gun. **Both of these values are in percentages.**
